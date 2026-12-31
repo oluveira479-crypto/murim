@@ -1,0 +1,184 @@
+:root {
+  --bg: #0f1715;
+  --panel: #172420;
+  --panel-2: #1e2f2a;
+  --text: #eef5f2;
+  --muted: #9eb3ac;
+  --accent: #4ade80;
+  --gold: #facc15;
+  --purple: #c084fc;
+  --danger: #f87171;
+  --border: #2c433c;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  padding: 20px;
+  line-height: 1.45;
+}
+
+.container {
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+.topbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+h1, h2 {
+  margin: 0 0 10px;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--border);
+  margin: 12px 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.stat {
+  background: var(--panel-2);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px 12px;
+}
+
+.stat small {
+  color: var(--muted);
+  display: block;
+  font-size: 12px;
+}
+
+.stat strong {
+  font-size: 16px;
+}
+
+button, select {
+  background: var(--panel-2);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 8px 12px;
+  cursor: pointer;
+  margin: 4px 4px 4px 0;
+  font-size: 14px;
+}
+
+button:hover {
+  border-color: var(--accent);
+}
+
+button.primary {
+  background: #1f4d36;
+  border-color: var(--accent);
+}
+
+button.danger {
+  background: #471d22;
+  border-color: var(--danger);
+}
+
+.chest-area {
+  text-align: center;
+  background: var(--panel-2);
+  border: 1px dashed var(--border);
+  border-radius: 12px;
+  padding: 16px;
+  margin: 12px 0;
+}
+
+.rarity-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  background: #283833;
+}
+
+.rarity-Comum {
+  color: #cbd5e1;
+  border: 1px solid #94a3b8;
+}
+
+.rarity-Raro {
+  color: var(--gold);
+  border: 1px solid var(--gold);
+}
+
+.rarity-Épico {
+  color: var(--purple);
+  border: 1px solid var(--purple);
+}
+
+.chest-box {
+  font-size: 52px;
+  display: inline-block;
+  transition: transform 0.2s ease;
+}
+
+.shake {
+  animation: shakeAnim 0.18s infinite;
+}
+
+@keyframes shakeAnim {
+  0% { transform: rotate(0deg) scale(1); }
+  25% { transform: rotate(-6deg) scale(1.05); }
+  50% { transform: rotate(6deg) scale(1.08); }
+  75% { transform: rotate(-4deg) scale(1.05); }
+  100% { transform: rotate(0deg) scale(1); }
+}
+
+.log {
+  background: #0b110f;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px;
+  max-height: 220px;
+  overflow-y: auto;
+  font-size: 14px;
+}
+
+.log p {
+  margin: 0 0 8px;
+  border-bottom: 1px solid #17221f;
+  padding-bottom: 6px;
+}
+
+.muted {
+  color: var(--muted);
+  font-size: 13px;
+}
